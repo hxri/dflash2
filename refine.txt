@@ -1,0 +1,7 @@
+Baseline throughput:             72.38 tok/s
+DFlash-refine throughput:       59.94 tok/s
+DFlash-refine speedup:          0.83
+Refine passes:                  2
+Average Acceptance length:      1.19
+Acceptance length histogram:    ['0.0%', '84.3%', '12.9%', '2.3%', '0.5%', '0.0%', '0.0%', '0.0%', '0.0%', '0.0%', '0.0%', '0.0%', '0.0%', '0.0%', '0.0%', '0.0%', '0.0%']
+(dflash) root@C.
